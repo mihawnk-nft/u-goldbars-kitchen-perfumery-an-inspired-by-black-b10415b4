@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/mihawnk-nft/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/reward.svg)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
 
 Entry for the [make.fun competition](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+([bounty page](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4))
 "Kitchen Perfumery: An Inspired-by Black Opium Recipe".
 
 `main.py` (pure Python standard library) writes one short original DIY
